@@ -1,0 +1,10 @@
+{
+  "format": "fontshelf-workspace",
+  "version": 1,
+  "hashes": {
+    "collections.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "notes.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "references.json": "516114efb115b86d61ba71a5817b2aa1cfb4e3661ce8be35ab864a2f35085f43",
+    "workspace.json": "f63f1bb8dc8a89fb23cc65299c37a2673306e1dffd7718a8c016dcaf584d1c04"
+  }
+}

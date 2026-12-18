@@ -1,0 +1,62 @@
+[
+  {
+    "displayFamily": "29LT Zarid Display",
+    "displaySubfamily": "Regular",
+    "fontAssetId": "2f27aaccf4561d63:0",
+    "id": "wref-1797433083939",
+    "isRequired": false,
+    "licenseStatus": "Unknown",
+    "matchState": "Available",
+    "recommendedWeight": "400",
+    "roleName": "Custom Role",
+    "sortOrder": 1,
+    "stableFontIdentity": "29LT Zarid Display:Regular",
+    "usageDescription": "Document where and why this font should be used in the project.",
+    "workspaceId": "ws-1797433068466"
+  },
+  {
+    "displayFamily": "29LT Zarid Display",
+    "displaySubfamily": "Regular",
+    "fontAssetId": "2f27aaccf4561d63:0",
+    "id": "wref-1797436914785",
+    "isRequired": false,
+    "licenseStatus": "Unknown",
+    "matchState": "Available",
+    "recommendedWeight": "400",
+    "roleName": "Custom Role",
+    "sortOrder": 2,
+    "stableFontIdentity": "29LT Zarid Display:Regular",
+    "usageDescription": "Document where and why this font should be used in the project.",
+    "workspaceId": "ws-1797433068466"
+  },
+  {
+    "displayFamily": "29LT Zarid Display",
+    "displaySubfamily": "Regular",
+    "fontAssetId": "2f27aaccf4561d63:0",
+    "id": "wref-1797468404167",
+    "isRequired": false,
+    "licenseStatus": "Unknown",
+    "matchState": "Available",
+    "recommendedWeight": "400",
+    "roleName": "Custom Role",
+    "sortOrder": 3,
+    "stableFontIdentity": "29LT Zarid Display:Regular",
+    "usageDescription": "Document where and why this font should be used in the project.",
+    "workspaceId": "ws-1797433068466"
+  },
+  {
+    "displayFamily": "29LT Zarid Display",
+    "displaySubfamily": "Regular",
+    "fontAssetId": "2f27aaccf4561d63:0",
+    "id": "wref-1797531335619",
+    "isRequired": false,
+    "licenseStatus": "Unknown",
+    "matchState": "Available",
+    "recommendedWeight": "400",
+    "roleName": "Custom Role",
+    "sortOrder": 4,
+    "stableFontIdentity": "29LT Zarid Display:Regular",
+    "usageDescription": "Document where and why this font should be used in the project.",
+    "workspaceId": "ws-1797433068466"
+  }
+]
